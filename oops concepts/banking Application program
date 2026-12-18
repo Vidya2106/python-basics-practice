@@ -1,0 +1,21 @@
+class BankAccount:
+
+    bank_name = "SBI"
+
+    def __init__(self):
+
+        self.name = input("Enter the name here: ")
+        self.balance = int(input("Enter the balance: "))
+
+
+account1 = BankAccount()
+account2 = BankAccount()
+
+
+print(account1.name)
+print(account1.balance)
+print(account1.bank_name)
+
+print(account2.name)
+print(account2.balance)
+print(account2.bank_name)

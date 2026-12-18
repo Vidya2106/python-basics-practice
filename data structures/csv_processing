@@ -1,0 +1,30 @@
+import csv
+
+try:
+    with open("data structures/employees.csv", "r") as file:
+
+        reader = csv.reader(file)
+
+        next(reader)  # Skip heading
+
+        with open("data structures/filtered.csv", "w", newline="") as output:
+
+            writer = csv.writer(output)
+
+            writer.writerow(["Name", "Salary"])
+
+            for row in reader:
+
+                if int(row[1]) >= 30000:
+                    writer.writerow(row)
+
+    print("Data saved successfully!")
+
+except FileNotFoundError:
+    print("File not found!")
+
+except ValueError:
+    print("Invalid data!")
+
+except Exception as e:
+    print("Error:", e)

@@ -1,0 +1,5 @@
+name = input("Enter a word: ")
+
+reverse = name[::-1]
+
+print("Reversed word:", reverse)

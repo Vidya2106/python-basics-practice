@@ -1,0 +1,25 @@
+
+students = {
+    "Vivi": int(input("Enter Vivi's marks: ")),
+    "Anu": int(input("Enter Anu's marks: ")),
+    "Priya": int(input("Enter Priya's marks: ")),
+    "Riya": int(input("Enter Riya's marks: "))
+}
+
+
+print(students)
+
+
+print("Vivi's Marks:", students["Vivi"])
+
+
+students["Divya"] = 88
+
+
+students["Anu"] = 95
+
+
+del students["Riya"]
+
+for name, marks in students.items():
+    print(name, ":", marks)
